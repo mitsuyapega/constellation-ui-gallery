@@ -1,0 +1,30 @@
+import { Meta, Primary, Controls } from '@storybook/addon-docs/blocks';
+import * as DemoStories from './demo.stories';
+
+<Meta of={DemoStories} />
+
+# Overview
+
+Render an embedded data list as an editable table in which selected columns are right-aligned, so that digits line up across rows (for example, quantities and amounts).
+
+This component is based on the Editable Table Layout. Cells are rendered by Constellation using `createComponent`, so each cell uses the out-of-the-box field component (Currency, Integer, Decimal, and so on). The out-of-the-box inputs inherit the cell alignment, so the typed value is right-aligned as well.
+
+The component supports the following functionality:
+
+- add, delete rows, update fields
+- right-align the columns listed in **Right-aligned fields** (header and cells, including the input value)
+- 1st column is frozen
+
+Like the Editable Table Layout, it does not support many standard functionalities of the out-of-the-box embedded table, such as "visible when," "disable when," and "readonly when" conditions on fields. Use this component only when absolutely necessary.
+
+<Primary />
+
+# Configuration
+
+Create a new view, use this layout template, and in the region select all the fields of your embedded data list.
+
+In **Right-aligned fields**, enter the property names of the columns to right-align, separated by commas (for example `OrderQty, UnitCost, TotalCost`). Columns that are not listed keep the default alignment.
+
+## Props
+
+<Controls />

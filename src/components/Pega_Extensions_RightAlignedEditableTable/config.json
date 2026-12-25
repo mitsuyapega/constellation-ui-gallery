@@ -1,0 +1,28 @@
+{
+    "name": "Pega_Extensions_RightAlignedEditableTable",
+    "label": "Right-aligned Editable Table",
+    "description": "Editable table for an embedded data list with configurable right-aligned columns",
+    "organization": "Pega",
+    "version": "4.0.1",
+    "library": "Extensions",
+    "allowedApplications": [],
+    "componentKey": "Pega_Extensions_RightAlignedEditableTable",
+    "type": "Template",
+    "subtype": "DETAILS",
+    "properties": [
+        {
+            "name": "A",
+            "label": "Region A",
+            "format": "CONTENTPICKER",
+            "addTypeList": [
+                "Fields"
+            ],
+            "allowCreatingGroup": false
+        },
+        {
+            "name": "rightAlignedFields",
+            "label": "Right-aligned fields (comma separated property names)",
+            "format": "TEXT"
+        }
+    ]
+}
